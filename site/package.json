@@ -1,0 +1,9 @@
+{
+  "name": "xinyi-psy-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "心灵解忧杂货铺 · 心理测评静态站（Netlify 直接部署，零构建）",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}
